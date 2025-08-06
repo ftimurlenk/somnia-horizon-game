@@ -16,4 +16,4 @@ export const somniaTestnet = {
 export const LEADERBOARD_CONTRACT_ADDRESS = "0x1C8DDEb50Cee115EA70B72fcbc9aeD7a2dBA13C9";
 
 // Kendi backend API'nizin skor kaydetme URL'si.
-export const BACKEND_API_URL = "http://localhost:3001/api/submit-score"; // Geliştirme için örnek URL
+export const BACKEND_API_URL = "http://somniahorizon.fun:3001/api/submit-score"; // Geliştirme için örnek URL
